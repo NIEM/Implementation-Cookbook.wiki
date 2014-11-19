@@ -1,6 +1,7 @@
 A common concern regarding NIEM is the size of NIEM documents. Large documents may take longer to send, or may take more disk space or other resources to process.
 
-# Reducing the size of XML documents
+Reducing the size of XML documents
+----
 
 One strategy is to design XML documents so that they contain less data, or to reduce the amount of data sent. Strategies include:
 
@@ -8,6 +9,9 @@ One strategy is to design XML documents so that they contain less data, or to re
 1. Use caching to reduce retransmission.
 1. Use lazy strategies: Only send what is needed, when it is needed.
 1. Use NIEM constructs to [[avoid replicating data in a NIEM XML document|Avoid replicating data in a NIEM XML document]].
+
+Compression
+----
 
 If you are concerned with the size of an on-disk XML document, standard compression applications, such as gzip, compress XML documents, including NIEM documents, very well.
 
